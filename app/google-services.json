@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "818606523712",
+    "project_id": "lab4-fanada-1e30f",
+    "storage_bucket": "lab4-fanada-1e30f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:818606523712:android:b358889a9033b3a29766a5",
+        "android_client_info": {
+          "package_name": "com.ict602.lab4_fanada"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADvrOE70UDSCP8bpGOe9J-J9tEOoJBm5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
